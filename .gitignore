@@ -8,6 +8,9 @@
 *.so
 *.dylib
 
+# Nibble binary built with `go build` (macOS/Linux, no extension)
+/nibble
+
 # Test binary, built with `go test -c`
 *.test
 
@@ -26,9 +29,16 @@ profile.cov
 go.work
 go.work.sum
 
+# GoReleaser output
+dist/
+
 # env file
 .env
 
 # Editor/IDE
-# .idea/
-# .vscode/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
